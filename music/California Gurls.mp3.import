@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://1cf3qywin3ax"
+path="res://.godot/imported/California Gurls.mp3-6c6c2ea00715ef774f2a76476b5c8cc5.mp3str"
+
+[deps]
+
+source_file="res://music/California Gurls.mp3"
+dest_files=["res://.godot/imported/California Gurls.mp3-6c6c2ea00715ef774f2a76476b5c8cc5.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

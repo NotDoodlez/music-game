@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://cst257su0ila4"]
+
+[ext_resource type="AudioStream" uid="uid://1cf3qywin3ax" path="res://music/California Gurls.mp3" id="1_0xm2m"]
+[ext_resource type="Script" uid="uid://bel63b2xvu5rf" path="res://conductor.gd" id="2_h2yge"]
+
+[node name="Main" type="Node2D" unique_id=1405531029]
+
+[node name="Conductor" type="AudioStreamPlayer" parent="." unique_id=513349044]
+stream = ExtResource("1_0xm2m")
+script = ExtResource("2_h2yge")
