@@ -11,6 +11,7 @@ config_version=5
 [application]
 
 config/name="Music Game"
+run/main_scene="uid://cst257su0ila4"
 config/features=PackedStringArray("4.8", "GL Compatibility")
 config/icon="res://icon.svg"
 
@@ -22,7 +23,7 @@ window/stretch/mode="canvas_items"
 
 [editor_plugins]
 
-enabled=PackedStringArray("res://addons/godot_super-wakatime/plugin.cfg")
+enabled=PackedStringArray("res://addons/godot_midi/plugin.cfg", "res://addons/godot_super-wakatime/plugin.cfg")
 
 [gui]
 

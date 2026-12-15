@@ -1,0 +1,14 @@
+[remap]
+
+importer="com.nlaha.godotmidi"
+type="MidiResource"
+uid="uid://c4cd4gk8iyli4"
+path="res://.godot/imported/AUD_MB1230.mid-0d9d7fae3b4fac9c0639f01fcac6c916.res"
+
+[deps]
+
+source_file="res://music/AUD_MB1230.mid"
+dest_files=["res://.godot/imported/AUD_MB1230.mid-0d9d7fae3b4fac9c0639f01fcac6c916.res"]
+
+[params]
+
