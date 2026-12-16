@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://cdf5bk8wxwf3q"]
+
+[ext_resource type="Script" uid="uid://bvci4w6qhjara" path="res://midi_main.gd" id="1_g7bu1"]
+[ext_resource type="MidiResource" uid="uid://mukb7d22upxs" path="res://music/Raise Up Your Bat.mid" id="1_rne6e"]
+[ext_resource type="AudioStream" uid="uid://b7y400am6mv5" path="res://music/Raise Up Your Bat.mp3" id="2_g7bu1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_y8v4v"]
+size = Vector2(80, 120)
+
+[node name="MidiMain" type="Node2D" unique_id=1200353593]
+script = ExtResource("1_g7bu1")
+
+[node name="MidiPlayer" type="MidiPlayer" parent="." unique_id=550438953]
+midi = ExtResource("1_rne6e")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1736134387]
+stream = ExtResource("2_g7bu1")
+
+[node name="hitzone" type="Node2D" parent="." unique_id=305677685]
+
+[node name="hitzone_0" type="Area2D" parent="hitzone" unique_id=1455827830]
+position = Vector2(426, 560)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="hitzone/hitzone_0" unique_id=1933898606]
+shape = SubResource("RectangleShape2D_y8v4v")
+
+[node name="hitzone_1" type="Area2D" parent="hitzone" unique_id=1609306907]
+position = Vector2(526, 560)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="hitzone/hitzone_1" unique_id=1544878015]
+shape = SubResource("RectangleShape2D_y8v4v")
+
+[node name="hitzone_2" type="Area2D" parent="hitzone" unique_id=1192376010]
+position = Vector2(626, 560)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="hitzone/hitzone_2" unique_id=252214482]
+shape = SubResource("RectangleShape2D_y8v4v")
+
+[node name="hitzone_3" type="Area2D" parent="hitzone" unique_id=2130708026]
+position = Vector2(726, 560)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="hitzone/hitzone_3" unique_id=1575675964]
+shape = SubResource("RectangleShape2D_y8v4v")
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=1672825523]
+
+[node name="Score" type="Label" parent="UI" unique_id=1458058569]
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="Combo" type="Label" parent="UI" unique_id=2082817647]
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="Judge" type="Label" parent="UI" unique_id=6763555]
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="notes" type="Node2D" parent="." unique_id=1850136916]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1593301853]
+offset_top = 560.0
+offset_right = 1156.0
+offset_bottom = 580.0

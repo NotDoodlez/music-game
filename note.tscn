@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://wwpqmg4sxfva"]
+
+[ext_resource type="Script" uid="uid://6h43quiefqsa" path="res://note.gd" id="1_doocs"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rf3o7"]
+size = Vector2(80, 80)
+
+[node name="note" type="Area2D" unique_id=727589605]
+script = ExtResource("1_doocs")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1545231413]
+offset_left = -40.0
+offset_top = -40.0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=482474135]
+shape = SubResource("RectangleShape2D_rf3o7")
